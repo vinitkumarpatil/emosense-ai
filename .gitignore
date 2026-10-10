@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# build output
+frontend/dist/
+# face-api model weights: regenerated from the pinned npm package by
+# `npm run copy-models` (runs automatically before dev/build). Not committed.
+frontend/public/models/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+.env.local
+backend/.env
+*.local
+
+# editor / os / tooling
+.DS_Store
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# test / coverage
+coverage/
+.pytest_cache/
+.vitest/
